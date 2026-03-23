@@ -1,0 +1,44 @@
+[
+  {
+    "name": "Força",
+    "iconKey": "strength",
+    "createdAt": {
+      "$timestamp": "2025-11-12T12:00:00.000Z"
+    }
+  },
+  {
+    "name": "Destreza",
+    "iconKey": "dexterity",
+    "createdAt": {
+      "$timestamp": "2025-11-12T12:00:01.000Z"
+    }
+  },
+  {
+    "name": "Constituição",
+    "iconKey": "constitution",
+    "createdAt": {
+      "$timestamp": "2025-11-12T12:00:02.000Z"
+    }
+  },
+  {
+    "name": "Inteligência",
+    "iconKey": "intelligence",
+    "createdAt": {
+      "$timestamp": "2025-11-12T12:00:03.000Z"
+    }
+  },
+  {
+    "name": "Sabedoria",
+    "iconKey": "wisdom",
+    "createdAt": {
+      "$timestamp": "2025-11-12T12:00:04.000Z"
+    }
+  },
+  {
+    "name": "Carisma",
+    "iconKey": "charisma",
+    "createdAt": {
+      "$timestamp": "2025-11-12T12:00:05.000Z"
+    }
+  }
+]
